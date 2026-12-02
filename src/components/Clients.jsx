@@ -29,6 +29,7 @@ const clients = [
   "/logos/logo22.jpeg",
   "/logos/logo23.jpeg",
   "/logos/logo24.jpeg",
+  "/logos/logo25.jpg",
 ];
 
 export default function Clients() {
@@ -36,7 +37,7 @@ export default function Clients() {
 
   const t = messages[locale].clients;
 
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "/site_jama";
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
   return (
     <section className="bg-white py-20">
