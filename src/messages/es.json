@@ -319,25 +319,68 @@
     "cardDescription": "Ejecución de cimentaciones con altos estándares técnicos, equipo especializado y seguimiento completo de la obra.",
     "items": [
       {
-        "image": "/images/cases/case1.jpeg",
+               "images": [
+        "/images/cases/case1.jpeg",
+        "/images/cases/case1-2.jpeg",
+        "/images/cases/case1-3.jpeg",
+        "/images/cases/case1-4.jpeg",
+        "/images/cases/case1-5.jpeg"
+      ],
         "title": "Cimentación industrial N.º 170",
         "city": "Valença • RJ",
         "description": "Cimentación para una línea de corte transversal de 2000 x 25 mm, equipo esencial en la industria del acero, responsable de cortar bobinas en chapas con alta precisión y productividad."
       },
       {
-        "image": "/images/cases/case2.jpeg",
+        "images": [
+        "/images/cases/case2.jpeg",
+        "/images/cases/case2-2.jpeg",
+        "/images/cases/case2-3.jpeg",
+        "/images/cases/case2-4.jpeg",
+        "/images/cases/case2-5.jpeg",
+        "/images/cases/case2-6.jpeg",
+        "/images/cases/case2-7.jpeg",
+        "/images/cases/case2-8.jpeg",
+        "/images/cases/case2-9.jpeg",
+        "/images/cases/case2-10.jpeg",
+        "/images/cases/case2-11.jpeg"
+      ],
         "title": "Cimentación industrial N.º 168",
         "city": "Betim • MG",
         "description": "Cimentación finalizada para la instalación de una máquina de corte transversal de 2000 x 25 mm."
       },
       {
-        "image": "/images/cases/case3.jpg",
+              "images": [
+        "/images/cases/case3.jpg",
+        "/images/cases/case3-2.jpeg",
+        "/images/cases/case3-3.jpeg",
+        "/images/cases/case3-4.jpeg",
+        "/images/cases/case3-5.jpeg",
+        "/images/cases/case3-6.jpeg",
+        "/images/cases/case3-7.jpeg",
+        "/images/cases/case3-8.jpeg",
+        "/images/cases/case3-9.jpeg"
+      ],
         "title": "Nave industrial",
         "city": "Ipiranga • SP",
         "description": "Nave industrial con 6.100 m² de área construida, incluyendo cimentación e instalación del sistema contra incendios."
       },
       {
-        "image": "/images/cases/case4.jpeg",
+              "images": [
+        "/images/cases/case4.jpeg",
+        "/images/cases/case4-2.jpeg",
+        "/images/cases/case4-3.jpeg",
+        "/images/cases/case4-4.jpeg",
+        "/images/cases/case4-5.jpeg",
+        "/images/cases/case4-6.jpeg",
+        "/images/cases/case4-7.jpeg",
+        "/images/cases/case4-8.jpeg",
+        "/images/cases/case4-9.jpeg",
+        "/images/cases/case4-10.jpeg",
+        "/images/cases/case4-11.jpeg",
+        "/images/cases/case4-12.jpeg",
+        "/images/cases/case4-13.jpeg",
+        "/images/cases/case4-14.jpeg"
+      ],
         "title": "Nave industrial",
         "city": "Volta Redonda • RJ",
         "description": "Nave con estructura preparada para puentes grúa de 5/10/20 toneladas."

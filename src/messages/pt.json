@@ -325,25 +325,68 @@
     "cardDescription": "Execução de fundações com alto padrão técnico, equipe especializada e acompanhamento completo da obra.",
     "items": [
       {
-        "image": "/images/cases/case1.jpeg",
+              "images": [
+        "/images/cases/case1.jpeg",
+        "/images/cases/case1-2.jpeg",
+        "/images/cases/case1-3.jpeg",
+        "/images/cases/case1-4.jpeg",
+        "/images/cases/case1-5.jpeg"
+      ],
         "title": "Fundação industrial N° 170",
         "city": "Valença • RJ",
         "description":"Fundação para uma linha de corte transversal 2000 x 25mm – equipamento essencial na indústria do aço, responsável pelo corte de bobinas em chapas com alta precisão e produtividade."
       },
       {
-        "image": "/images/cases/case2.jpeg",
+              "images": [
+        "/images/cases/case2.jpeg",
+        "/images/cases/case2-2.jpeg",
+        "/images/cases/case2-3.jpeg",
+        "/images/cases/case2-4.jpeg",
+        "/images/cases/case2-5.jpeg",
+        "/images/cases/case2-6.jpeg",
+        "/images/cases/case2-7.jpeg",
+        "/images/cases/case2-8.jpeg",
+        "/images/cases/case2-9.jpeg",
+        "/images/cases/case2-10.jpeg",
+        "/images/cases/case2-11.jpeg"
+      ],
         "title": "Fundação industrial N° 168",
         "city": "Betim • MG",
         "description":"Fundação concluída para instalação de máquina de corte transversal 2.000x25mm."
       },
       {
-        "image": "/images/cases/case3.jpg",
+              "images": [
+        "/images/cases/case3.jpg",
+        "/images/cases/case3-2.jpeg",
+        "/images/cases/case3-3.jpeg",
+        "/images/cases/case3-4.jpeg",
+        "/images/cases/case3-5.jpeg",
+        "/images/cases/case3-6.jpeg",
+        "/images/cases/case3-7.jpeg",
+        "/images/cases/case3-8.jpeg",
+        "/images/cases/case3-9.jpeg"
+      ],
         "title": "Galpão industrial",
         "city": "Ipiranga  • SP",
         "description":"Galpão industrial com 6.100m² de área construída, incluindo fundação e montagem de sistema de bombeiro."
       },
       {
-        "image": "/images/cases/case4.jpeg",
+              "images": [
+        "/images/cases/case4.jpeg",
+        "/images/cases/case4-2.jpeg",
+        "/images/cases/case4-3.jpeg",
+        "/images/cases/case4-4.jpeg",
+        "/images/cases/case4-5.jpeg",
+        "/images/cases/case4-6.jpeg",
+        "/images/cases/case4-7.jpeg",
+        "/images/cases/case4-8.jpeg",
+        "/images/cases/case4-9.jpeg",
+        "/images/cases/case4-10.jpeg",
+        "/images/cases/case4-11.jpeg",
+        "/images/cases/case4-12.jpeg",
+        "/images/cases/case4-13.jpeg",
+        "/images/cases/case4-14.jpeg"
+      ],
         "title": "Galpão industrial",
         "city": "Volta Redonda • RJ",
         "description":"Galpão com estrutura para pontes rolantes de 5/10/20."

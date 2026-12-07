@@ -325,25 +325,68 @@
     "cardDescription": "Foundation work executed with high technical standards, a specialized team, and comprehensive project supervision.",
         "items": [
       {
-        "image": "/images/cases/case1.jpeg",
+               "images": [
+        "/images/cases/case1.jpeg",
+        "/images/cases/case1-2.jpeg",
+        "/images/cases/case1-3.jpeg",
+        "/images/cases/case1-4.jpeg",
+        "/images/cases/case1-5.jpeg"
+      ],
         "title": "Industrial foundation N° 170",
         "city": "Valença • RJ",
         "description":"Foundation for a 2000 x 25mm cross-cutting line – essential equipment in the steel industry, responsible for cutting coils into sheets with high precision and productivity."
       },
       {
-        "image": "/images/cases/case2.jpeg",
+        "images": [
+        "/images/cases/case2.jpeg",
+        "/images/cases/case2-2.jpeg",
+        "/images/cases/case2-3.jpeg",
+        "/images/cases/case2-4.jpeg",
+        "/images/cases/case2-5.jpeg",
+        "/images/cases/case2-6.jpeg",
+        "/images/cases/case2-7.jpeg",
+        "/images/cases/case2-8.jpeg",
+        "/images/cases/case2-9.jpeg",
+        "/images/cases/case2-10.jpeg",
+        "/images/cases/case2-11.jpeg"
+      ],
         "title": "Industrial foundation N° 168",
         "city": "Betim • MG",
         "description":"Foundation completed for installation of a 2000x25mm cross-cutting machine."
       },
       {
-        "image": "/images/cases/case3.jpg",
+              "images": [
+        "/images/cases/case3.jpg",
+        "/images/cases/case3-2.jpeg",
+        "/images/cases/case3-3.jpeg",
+        "/images/cases/case3-4.jpeg",
+        "/images/cases/case3-5.jpeg",
+        "/images/cases/case3-6.jpeg",
+        "/images/cases/case3-7.jpeg",
+        "/images/cases/case3-8.jpeg",
+        "/images/cases/case3-9.jpeg"
+      ],
         "title": "Industrial warehouse",
         "city": "Ipiranga  • SP",
         "description":"Industrial warehouse with 6,100m² of constructed area, including foundation and fire suppression system installation."
       },
       {
-        "image": "/images/cases/case4.jpeg",
+              "images": [
+        "/images/cases/case4.jpeg",
+        "/images/cases/case4-2.jpeg",
+        "/images/cases/case4-3.jpeg",
+        "/images/cases/case4-4.jpeg",
+        "/images/cases/case4-5.jpeg",
+        "/images/cases/case4-6.jpeg",
+        "/images/cases/case4-7.jpeg",
+        "/images/cases/case4-8.jpeg",
+        "/images/cases/case4-9.jpeg",
+        "/images/cases/case4-10.jpeg",
+        "/images/cases/case4-11.jpeg",
+        "/images/cases/case4-12.jpeg",
+        "/images/cases/case4-13.jpeg",
+        "/images/cases/case4-14.jpeg"
+      ],
         "title": "Industrial warehouse",
         "city": "Volta Redonda • RJ",
         "description":"Warehouse with structure for 5/10/20 inch overhead cranes."
